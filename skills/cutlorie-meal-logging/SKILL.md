@@ -2,7 +2,7 @@
 name: cutlorie-meal-logging
 description: Log meals from food and drink descriptions, meal photos, or previous entries in Cutlorie. Edit, delete, or restore logged meals, add or overwrite water intake, and save packaged foods to the personal food library. Use when the user says what they ate or drank, shares a meal photo, repeats a meal, or asks to log water or correct, delete, or restore an entry.
 metadata:
-  version: "3.1.3"
+  version: "3.1.4"
 ---
 
 # Cutlorie meal logging

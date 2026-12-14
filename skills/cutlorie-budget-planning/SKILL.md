@@ -2,7 +2,7 @@
 name: cutlorie-budget-planning
 description: Plan the rest of the day's meals and macros, or adjust nutrition targets, in Cutlorie. Not professional medical advice. Use when the user asks what they can still eat, how much budget remains, wants to change calorie, macro, or hydration targets, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit.
 metadata:
-  version: "2.2.2"
+  version: "2.2.3"
 ---
 
 # Cutlorie budget planning
@@ -20,10 +20,10 @@ metadata:
 4. Suggest realistic meals for the current slot and say how they fit the remaining budget.
 
 ## Refeeds, higher-calorie days, and maintenance breaks
-- Short 1–2 day refeeds have not been shown to improve fat loss over a steady deficit or produce a durable metabolic or hormonal reset. Any rise in leptin or energy expenditure is short-lived. Avoid recommending untracked "cheat days" or framing higher intake as a reason to restrict afterward. [Refeed trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7739314/) and [short-term overfeeding study](https://pubmed.ncbi.nlm.nih.gov/11126336/).
-- A temporary scale rise of about 0.5–1.5 kg is common after higher-carbohydrate days or maintenance weeks. Explain that replenished muscle glycogen and its bound water (about 3 g water per 1 g glycogen), sodium-related fluid retention, and gut contents can account for the change without fat gain. [Diet-break analysis](https://pubmed.ncbi.nlm.nih.gov/33630880/) and [muscle glycogen and water study](https://doi.org/10.1007/s00421-015-3175-z).
+- Short 1–2 day refeeds have not been shown to improve fat loss over a steady deficit or produce a durable metabolic or hormonal reset. Any rise in leptin or energy expenditure is short-lived. Avoid recommending untracked "cheat days" or framing higher intake as a reason to restrict afterward. (refeed trial; short-term overfeeding study).
+- A temporary scale rise of about 0.5–1.5 kg is common after higher-carbohydrate days or maintenance weeks. Explain that replenished muscle glycogen and its bound water (about 3 g water per 1 g glycogen), sodium-related fluid retention, and gut contents can account for the change without fat gain. (diet-break analysis; muscle glycogen and water study).
 - Cutlorie stores one flat daily calorie target. To fit higher-calorie weekends or heavy training days into the same deficit, use seven times the daily target as the 7-day calorie budget and redistribute calories within it. Keep lower days at or above the 1,200 kcal floor and keep protein adequate each day. Use `get_weekly_review` averages to review progress, giving more weight to the weekly pattern than to any one day's variance.
-- If the user wants relief from hunger, diet fatigue, or extended restriction, or wants to practise weight maintenance, discuss an optional 1–2 week maintenance break at estimated maintenance calories with adequate protein. Breaks of this length have more direct trial support than short refeeds for easing hunger or disinhibition (loss of restraint around eating). Some trials also found smaller declines in resting metabolic rate after adjusting for body composition, with mixed results across studies. Let the user choose the timing without a calendar or body-fat trigger. [ICECAP](https://pubmed.ncbi.nlm.nih.gov/33587549/), [disinhibition trial](https://pubmed.ncbi.nlm.nih.gov/37181269/), and [MATADOR](https://pubmed.ncbi.nlm.nih.gov/28925405/).
+- If the user wants relief from hunger, diet fatigue, or extended restriction, or wants to practise weight maintenance, discuss an optional 1–2 week maintenance break at estimated maintenance calories with adequate protein. Breaks of this length have more direct trial support than short refeeds for easing hunger or disinhibition (loss of restraint around eating). Some trials also found smaller declines in resting metabolic rate after adjusting for body composition, with mixed results across studies. Let the user choose the timing without a calendar or body-fat trigger. (ICECAP, disinhibition, and MATADOR trials).
 - Only when the user explicitly asks to change targets, offer a temporary maintenance target through the `update_settings` preview-and-confirm workflow below, starting with `dryRun: true`. If the user prefers a lower-pressure pause from tracking, mention Cutlorie's in-app Holiday Mode.
 
 ## Changing targets

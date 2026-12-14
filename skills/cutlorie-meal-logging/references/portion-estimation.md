@@ -1,6 +1,6 @@
 # Portion estimation from photos
 
-Hand-portion guide from Precision Nutrition (`precisionnutrition.com`). Scale to the person's own hand and say which quantities are uncertain.
+Hand-portion guide adapted from Precision Nutrition. Scale to the person's own hand and say which quantities are uncertain.
 
 | Hand | Food group | Approximate portion |
 | --- | --- | --- |
