@@ -1,8 +1,8 @@
 ---
-name: nutroiq-exercise-logging
+name: cutlorie-exercise-logging
 description: Log workouts, walks, runs, and other exercise with activity calories in Cutlorie. Edit or delete logged exercises, or restore deleted exercises within 24 hours. Use when the user reports a workout or asks to correct, delete, or restore a logged exercise.
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Cutlorie exercise logging

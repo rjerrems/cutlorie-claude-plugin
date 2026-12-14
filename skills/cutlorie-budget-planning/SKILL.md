@@ -1,8 +1,8 @@
 ---
-name: nutroiq-budget-planning
+name: cutlorie-budget-planning
 description: Plan the rest of the day's meals and macros, or adjust nutrition targets, in Cutlorie. Use when the user asks what they can still eat, how much budget remains, wants to change calorie, macro, or hydration targets, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit.
 metadata:
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Cutlorie budget planning

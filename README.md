@@ -23,11 +23,11 @@ The Cutlorie MCP server exposes 24 tools across four capability groups:
 
 This plugin bundles five Cutlorie skills that guide how Claude uses the MCP tools:
 
-- **`nutroiq-meal-logging`**: Log meals from text, photos, or previous entries, edit/delete/restore meals, add or overwrite water intake, and save packaged foods to the personal food library.
-- **`nutroiq-exercise-logging`**: Log workouts with activity calories, edit or delete logged exercises, and restore deleted exercises within 24 hours.
-- **`nutroiq-budget-planning`**: Read daily budget and remaining macros, suggest fitting meals, and adjust nutrition targets via `update_settings` (with `dryRun` preview) only when asked.
-- **`nutroiq-daily-checkin`**: Read-only daily nutrition check-in for scheduled or unattended runs (`get_checkin`). Does not write, update, or delete data.
-- **`nutroiq-weekly-coaching`**: Read-only weekly nutrition review and coaching by default; updates nutrition targets via `update_settings` only when the user explicitly asks.
+- **`cutlorie-meal-logging`**: Log meals from text, photos, or previous entries, edit/delete/restore meals, add or overwrite water intake, and save packaged foods to the personal food library.
+- **`cutlorie-exercise-logging`**: Log workouts with activity calories, edit or delete logged exercises, and restore deleted exercises within 24 hours.
+- **`cutlorie-budget-planning`**: Read daily budget and remaining macros, suggest fitting meals, and adjust nutrition targets via `update_settings` (with `dryRun` preview) only when asked.
+- **`cutlorie-daily-checkin`**: Read-only daily nutrition check-in for scheduled or unattended runs (`get_checkin`). Does not write, update, or delete data.
+- **`cutlorie-weekly-coaching`**: Read-only weekly nutrition review and coaching by default; updates nutrition targets via `update_settings` only when the user explicitly asks.
 
 ## Data handling and privacy
 

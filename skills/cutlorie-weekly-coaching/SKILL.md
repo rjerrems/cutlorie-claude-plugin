@@ -1,8 +1,8 @@
 ---
-name: nutroiq-weekly-coaching
+name: cutlorie-weekly-coaching
 description: Review a week of nutrition in Cutlorie and give supportive coaching on trends, ideas for next week, refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit. Read-only by default. Update nutrition targets via update_settings only when the user explicitly asks. Use when the user asks how their week went, wants to understand trends or plan next week, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days.
 metadata:
-  version: "2.3.1"
+  version: "2.3.2"
 ---
 
 # Cutlorie weekly coaching
@@ -24,7 +24,7 @@ Summarize what went well, one pattern worth attention, and one practical idea fo
 - When the user asks about refeeds or reports diet fatigue, explain that 1–2 day refeeds have not been shown to accelerate fat loss or durably reset metabolism. Avoid "cheat day" language. [Refeed trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7739314/).
 - Offer two options. Shift calories across the week while keeping the 7-day calorie budget steady, lower days at or above the 1,200 kcal floor, and protein adequate each day. Or offer an optional 1–2 week maintenance break at estimated maintenance calories to ease hunger or diet fatigue. Let the user choose the timing without a calendar or body-fat trigger. Avoid promising that breaks improve adherence or reduce dropout. [ICECAP](https://pubmed.ncbi.nlm.nih.gov/33587549/).
 - Normalise a temporary scale rise of about 0.5–1.5 kg after higher-carbohydrate days or maintenance weeks. Replenished glycogen and water, sodium-related fluid retention, and gut contents can explain the change without fat gain. [Diet-break analysis](https://pubmed.ncbi.nlm.nih.gov/33630880/).
-- Change targets only on explicit request, using the `update_settings` preview-and-confirm workflow in [nutroiq-budget-planning](skill://nutroiq-budget-planning/SKILL.md).
+- Change targets only on explicit request, using the `update_settings` preview-and-confirm workflow in [cutlorie-budget-planning](skill://cutlorie-budget-planning/SKILL.md).
 
 ## Settings and HealthKit privacy
 - Display energy in the user's `energyUnit` (`kcal` or `kJ`, display only).

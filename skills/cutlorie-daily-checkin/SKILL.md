@@ -1,8 +1,8 @@
 ---
-name: nutroiq-daily-checkin
+name: cutlorie-daily-checkin
 description: Run a read-only daily nutrition check-in in Cutlorie for scheduled or unattended runs. Use when a scheduler or host asks for a daily summary of unlogged meal slots and nutrition or hydration gaps.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Cutlorie daily check-in
