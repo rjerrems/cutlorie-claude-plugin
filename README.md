@@ -29,6 +29,10 @@ This plugin bundles five Cutlorie skills that guide how Claude uses the MCP tool
 - **`cutlorie-daily-checkin`**: Read-only daily nutrition check-in for scheduled or unattended runs (`get_checkin`). Does not write, update, or delete data.
 - **`cutlorie-weekly-coaching`**: Read-only weekly nutrition review and coaching by default; updates nutrition targets via `update_settings` only when the user explicitly asks.
 
+## Not medical advice
+
+Cutlorie and its bundled skills provide general nutrition tracking, estimates, and informational coaching only. Outputs are **not professional medical advice**, diagnosis, or treatment, and do not replace clinical care. Consult a qualified doctor or dietitian for medical conditions or clinical dietary guidance.
+
 ## Data handling and privacy
 
 Your nutrition diary data, targets, and food library entries are transmitted only between Claude and the Cutlorie MCP server at `https://cutlorie.com/mcp` over HTTPS authenticated with OAuth 2.1 PKCE. No credentials, API keys, or bearer tokens are stored in this plugin bundle.

@@ -1,8 +1,8 @@
 ---
 name: cutlorie-weekly-coaching
-description: Review a week of nutrition in Cutlorie and give supportive coaching on trends, ideas for next week, refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit. Read-only by default. Update nutrition targets via update_settings only when the user explicitly asks. Use when the user asks how their week went, wants to understand trends or plan next week, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days.
+description: Review a week of nutrition in Cutlorie and give supportive coaching on trends, ideas for next week, refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit. Read-only by default. Update nutrition targets via update_settings only when the user explicitly asks. Not professional medical advice. Use when the user asks how their week went, wants to understand trends or plan next week, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days.
 metadata:
-  version: "2.3.2"
+  version: "2.3.3"
 ---
 
 # Cutlorie weekly coaching
@@ -29,3 +29,5 @@ Summarize what went well, one pattern worth attention, and one practical idea fo
 ## Settings and HealthKit privacy
 - Display energy in the user's `energyUnit` (`kcal` or `kJ`, display only).
 - Apple Health activity data is excluded from MCP connectors. Treat activity data as incomplete and avoid drawing conclusions from gaps.
+
+Outputs are general nutrition tracking and coaching only, not professional medical advice, and do not diagnose or treat health conditions; consult a qualified healthcare professional or dietitian for medical or clinical questions.

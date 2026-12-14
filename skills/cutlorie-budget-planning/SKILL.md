@@ -1,8 +1,8 @@
 ---
 name: cutlorie-budget-planning
-description: Plan the rest of the day's meals and macros, or adjust nutrition targets, in Cutlorie. Use when the user asks what they can still eat, how much budget remains, wants to change calorie, macro, or hydration targets, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit.
+description: Plan the rest of the day's meals and macros, or adjust nutrition targets, in Cutlorie. Not professional medical advice. Use when the user asks what they can still eat, how much budget remains, wants to change calorie, macro, or hydration targets, or asks about refeeds, diet breaks, maintenance breaks, or higher-calorie days during a calorie deficit.
 metadata:
-  version: "2.2.1"
+  version: "2.2.2"
 ---
 
 # Cutlorie budget planning
@@ -36,3 +36,5 @@ Call `update_settings` only when the user asks.
 4. Make one commit call with `dryRun: false` and `expectedVersion` set to `settingsVersion` from the preview. On the elicitation path this call starts the host confirmation.
 
 Valid ranges: `calories` 1200–10000, `waterTarget` 1–20 glasses. `autoBalance` rebalances macro targets when calories change.
+
+Outputs are general nutrition tracking and coaching only, not professional medical advice, and do not diagnose or treat health conditions; consult a qualified healthcare professional or dietitian for medical or clinical questions.

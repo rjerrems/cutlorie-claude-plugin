@@ -1,7 +1,7 @@
 {
   "name": "cutlorie",
-  "version": "1.0.2",
-  "description": "Log, edit, and delete meals and exercise, adjust or overwrite water intake, update targets, and review summaries and trends in your Cutlorie nutrition diary.",
+  "version": "1.0.3",
+  "description": "Log, edit, and delete meals and exercise, adjust or overwrite water intake, update targets, and review summaries and trends in your Cutlorie nutrition diary. For general nutrition tracking only; not professional medical advice.",
   "author": {
     "name": "Cutlorie",
     "email": "support@cutlorie.com",
