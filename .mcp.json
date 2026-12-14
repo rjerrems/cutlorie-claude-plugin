@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cutlorie": {
+      "type": "http",
+      "url": "https://cutlorie.com/mcp"
+    }
+  }
+}

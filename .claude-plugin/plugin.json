@@ -1,0 +1,14 @@
+{
+  "name": "cutlorie",
+  "version": "1.0.1",
+  "description": "Log, edit, and delete meals and exercise, adjust or overwrite water intake, update targets, and review summaries and trends in your Cutlorie nutrition diary.",
+  "author": {
+    "name": "Cutlorie",
+    "email": "support@cutlorie.com",
+    "url": "https://cutlorie.com"
+  },
+  "homepage": "https://cutlorie.com",
+  "privacyPolicyUrl": "https://cutlorie.com/privacy",
+  "repository": "https://github.com/rjerrems/cutlorie-claude-plugin",
+  "license": "MIT"
+}
